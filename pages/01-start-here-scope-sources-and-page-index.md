@@ -8,6 +8,8 @@ Reviewed: 2026-12-03. Next review: 2027-03-01, or sooner when NIST, the IETF or 
 
 Checked against: FIPS 203, 204 and 205, NIST IR 8547 (October 2026), SP 800-208 and SP 800-227.
 
+Licence: CC BY 4.0
+
 **Scope:** migration of software systems from RSA, Diffie-Hellman and elliptic-curve cryptography to the NIST post-quantum standards, with the background theory.
 
 Researched and written from the books and standards listed below. All book material is paraphrased and cited by page. No passages are copied.

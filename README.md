@@ -64,6 +64,10 @@ In the text, "page N" is the file in `pages/` whose name starts with that number
 - [20. Corrections Ledger and Red Flags](pages/20-corrections-ledger-and-red-flags.md)
 - [21. Sources](pages/21-sources.md)
 
+## Read it with an AI agent
+
+The same book is in the Trove marketplace, where an AI agent can read it page by page: https://heytrove.ai/marketplace/post-quantum-cryptography-theory-and-migration-handbook-ho9hcl
+
 ## Sources
 
 The handbook is researched from five cryptography books and from public standards and policy documents (NIST, IETF, CISA, NSA and others). All book material is paraphrased and cited by page. No passages are copied. Page 21 lists each source.
@@ -73,3 +77,7 @@ The handbook is researched from five cryptography books and from public standard
 - This is not a standard and not legal advice. Check a requirement against the source document before you rely on it.
 - Dates, sizes and deployment status are correct for the build date. Page 1 gives the documents that the text was checked against.
 - A cryptographer did not review this edition. Send corrections as an issue or a pull request.
+
+## Licence
+
+CC BY 4.0. You can share and adapt the text, also for commercial use, if you give credit to Sahar Carmel and link to this repository. See `LICENSE`.
