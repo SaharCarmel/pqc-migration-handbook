@@ -4,6 +4,8 @@ A handbook for the move from RSA, Diffie-Hellman and elliptic-curve cryptography
 
 2026 edition, version 1.0, built 2026-12-03. Next review: 2027-03-01.
 
+**New here? Read [Start Here: How to Move a Startup to Post-Quantum Cryptography](START-HERE.md).** It is a procedure of eight steps for a small team.
+
 ## Who it is for
 
 - An engineer who must plan or do a post-quantum migration and is not a cryptographer.
@@ -20,6 +22,7 @@ Guidance is written as rules: `RULE`, then `WHY` with a page citation, then `APP
 
 ## How to read it
 
+- You must plan a migration: read [START-HERE.md](START-HERE.md).
 - New to the topic: read pages 3, 4, 5 and 11 in that order.
 - You have a task: open page 2, find the task, and read only the pages that it names.
 - You review a design: read page 20.
