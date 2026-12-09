@@ -26,6 +26,41 @@ Guidance is written as rules: `RULE`, then `WHY` with a page citation, then `APP
 
 In the text, "page N" is the file in `pages/` whose name starts with that number.
 
+## Give this handbook to your AI agent with Trove
+
+<a href="https://heytrove.ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trove-logo-inverse.svg">
+    <img src="assets/trove-logo.svg" alt="Trove" height="56">
+  </picture>
+</a>
+
+[Trove](https://heytrove.ai) is a library of books that AI agents read. Your agent opens the page that it needs, uses it in its work, and cites it. It is not RAG: there is no vector search. The agent reads pages, as a person reads a book.
+
+This handbook is in the Trove marketplace, and it is free: **[Post-Quantum Cryptography: Theory and Migration Handbook](https://heytrove.ai/marketplace/post-quantum-cryptography-theory-and-migration-handbook-ho9hcl)**.
+
+Use Trove when you do more than read once:
+
+- **Your agent reads only the pages that the task needs.** Page 2 sends a task to its pages, so a question about TLS does not load 21 pages.
+- **Answers come with page citations.** You can check each claim against the page.
+- **No copy and paste.** The book is in the library of your agent in each project and each session.
+- **It works with the agent that you use.** Claude, Claude Code, ChatGPT, Codex, Cursor and GitHub Copilot.
+
+### Install
+
+```bash
+curl -fsSL https://heytrove.ai/install.sh | sh
+trove marketplace subscribe cmxf5mbq800tr0lkgj19lfvs9
+```
+
+The first command installs Trove and connects your agents. The second command adds this handbook to your library.
+
+Then ask your agent, for example:
+
+- "What do my books say about hybrid key exchange in TLS?"
+- "Use my books to make a cryptographic inventory of this repository."
+- "Review this design. It says that it is quantum-safe."
+
 ## Pages
 
 **Start**
@@ -63,10 +98,6 @@ In the text, "page N" is the file in `pages/` whose name starts with that number
 
 - [20. Corrections Ledger and Red Flags](pages/20-corrections-ledger-and-red-flags.md)
 - [21. Sources](pages/21-sources.md)
-
-## Read it with an AI agent
-
-The same book is in the Trove marketplace, where an AI agent can read it page by page: https://heytrove.ai/marketplace/post-quantum-cryptography-theory-and-migration-handbook-ho9hcl
 
 ## Sources
 
